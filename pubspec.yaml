@@ -1,0 +1,24 @@
+name: school_master_admin
+description: "Master Admin Dashboard for School OS"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # 1️⃣ Add these two packages:
+  http: ^1.1.0                # To send requests to your Express backend
+  flutter_secure_storage: ^9.0.0 # To safely save the JWT token on the phone
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
